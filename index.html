@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className+=' js';</script>
+<script>
+/* Luport: framed -> the start page brings the navigation, so hide the own one (class "embedded");
+   opened directly -> open this page in the start page viewer */
+(function(){var d=document.documentElement;if(window.self!==window.top){d.className+=' embedded';return;}
+var q=/[?&]lang=(de|en)\b/.exec(location.search);if(q)try{localStorage.setItem('luport-lang',q[1]);}catch(e){}
+if(/^https?:$/.test(location.protocol))location.replace(location.origin+'/#dictate');})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dictate — Offline-Diktieren / Offline dictation</title>
+<meta name="description" content="Dictate — offline voice dictation for Linux and Windows: hold a key, speak, release, text appears at the cursor. No cloud, nothing stored.">
+<link rel="stylesheet" href="css/detail-base.css">
+<link rel="stylesheet" href="css/page.css">
+<style>
+:root{--neon:#39ff9e;--neon-2:#16e0ff;--neon-soft:rgba(57,255,158,.12)}
+.langtoggle button[aria-pressed="true"]{color:#04130c}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="topbar reveal">
+      <a class="brand" href="https://luport.de/" target="_top"><span class="dot"></span> Luport</a>
+      <div class="right"></div>
+    </div>
+    <p class="eyebrow reveal" data-lang="de">Offline-Diktieren für Linux und Windows</p>
+    <p class="eyebrow reveal" data-lang="en">Offline dictation for Linux and Windows</p>
+    <h1 class="hero reveal">
+      <span data-lang="de">Sprechen. Loslassen. <span class="accent">Text.</span></span>
+      <span data-lang="en">Speak. Release. <span class="accent">Text.</span></span>
+    </h1>
+    <p class="hero-sub reveal" data-lang="de"><b>Dictate</b> schreibt, was du sagst, dorthin, wo dein Cursor steht – offline auf der CPU, ohne API-Schlüssel, ohne Cloud. Nichts wird gespeichert, keine Telemetrie.</p>
+    <p class="hero-sub reveal" data-lang="en"><b>Dictate</b> types what you say wherever your cursor is – offline on the CPU, no API key, no cloud. Nothing is stored, no telemetry.</p>
+    <div class="meta-row reveal"><span class="tag">// offline</span><span class="tag">// Linux X11 / Wayland</span><span class="tag">// Windows 10/11</span><span class="tag">// Open Source (MIT)</span></div>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-num">01</span>
+      <h2 data-lang="de">So funktioniert es</h2>
+      <h2 data-lang="en">How it works</h2>
+    </div>
+<div class="reveal" data-lang="de">
+<p>Taste halten (Standard: <code>F9</code>), sprechen, loslassen: Der erkannte Text erscheint dort, wo der Cursor steht – in Editoren, Terminals, Browsern, Chat-Fenstern. Dictate läuft unter Linux (X11 und natives Wayland) und unter Windows 10/11.</p>
+</div>
+<div class="reveal" data-lang="en">
+<p>Hold a key (default: <code>F9</code>), speak, release: the recognised text is typed wherever your cursor is – in editors, terminals, browsers and chat windows. Dictate runs on Linux (X11 and native Wayland) and on Windows 10/11.</p>
+</div>
+<figure class="reveal"><svg viewBox="0 0 720 200" role="img" aria-label="Illustration des Ablaufs: Taste F9 halten, Mikrofon, Text am Cursor / Illustration of the flow: hold F9, microphone, text at the cursor" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="200" fill="#070a12"/>
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" text-anchor="middle">
+    <rect x="40" y="52" width="110" height="80" rx="12" fill="rgba(57,255,158,.10)" stroke="#39ff9e" stroke-width="2"/>
+    <text x="95" y="102" font-size="34" font-weight="700" fill="#39ff9e">F9</text>
+    <text x="95" y="160" font-size="12" fill="#7e8a97">halten · hold</text>
+    <path d="M168 92h64m-12-10l12 10-12 10" fill="none" stroke="#16e0ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="300" y="38" width="40" height="70" rx="20" fill="rgba(22,224,255,.10)" stroke="#16e0ff" stroke-width="2"/>
+    <path d="M284 92a36 36 0 0 0 72 0M320 128v18m-18 0h36" fill="none" stroke="#16e0ff" stroke-width="2" stroke-linecap="round"/>
+    <text x="320" y="176" font-size="12" fill="#7e8a97">sprechen · speak</text>
+    <path d="M388 92h64m-12-10l12 10-12 10" fill="none" stroke="#16e0ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="480" y="52" width="200" height="80" rx="8" fill="#0b0e16" stroke="#39ff9e" stroke-opacity=".6" stroke-width="2"/>
+    <rect x="496" y="74" width="120" height="8" rx="4" fill="#c7d0d9" fill-opacity=".55"/>
+    <rect x="496" y="96" width="80" height="8" rx="4" fill="#c7d0d9" fill-opacity=".55"/>
+    <rect x="582" y="92" width="3" height="16" fill="#39ff9e"/>
+    <text x="580" y="160" font-size="12" fill="#7e8a97">Text am Cursor · text at the cursor</text>
+  </g>
+</svg><figcaption><span data-lang="de">Illustration des Ablaufs, kein Screenshot der Anwendung.</span><span data-lang="en">Illustration of the flow, not a screenshot of the application.</span></figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-num">02</span>
+      <h2 data-lang="de">Funktionen</h2>
+      <h2 data-lang="en">Features</h2>
+    </div>
+<div class="reveal" data-lang="de">
+<div class="cols"><div class="box"><h3>Zwei Modi</h3><p>Push-to-talk (halten) oder Umschalten (einmal tippen zum Starten, einmal zum Beenden).</p></div><div class="box"><h3>Tray-Symbol</h3><p>Zeigt den Zustand: bereit, Aufnahme, Transkription. Menü mit Einstellungen, Neustart und Beenden.</p></div><div class="box"><h3>Freie Tastenwahl</h3><p>F1–F12, Strg, Alt, Umschalt, Super; unter Linux zusätzlich Maus-Seitentasten.</p></div><div class="box"><h3>Einstellungen</h3><p>Modus, Hotkey, CPU-Threads, Mindest-Haltedauer, Einfüge-Ziel unter Wayland (Terminal oder Anwendungen).</p></div><div class="box"><h3>Wayland und X11</h3><p>Unter Wayland über evdev und ydotool, unter X11 mit pynput/xdotool. Unter Windows läuft alles über pynput.</p></div><div class="box"><h3>Deutsch, auf der CPU</h3><p>Deutsch nachtrainiertes Parakeet-Modell über sherpa-onnx. Gemessen auf einem Ryzen-9-Rechner mit 4 Threads: etwa 50 ms Dekodierzeit für 2 Sekunden Audio.</p></div></div>
+</div>
+<div class="reveal" data-lang="en">
+<div class="cols"><div class="box"><h3>Two modes</h3><p>Push-to-talk (hold) or toggle (tap once to start, once to stop).</p></div><div class="box"><h3>Tray icon</h3><p>Shows the state: ready, recording, transcribing. Menu with Settings, Restart and Quit.</p></div><div class="box"><h3>Free key choice</h3><p>F1–F12, Ctrl, Alt, Shift, Super; on Linux also mouse side buttons.</p></div><div class="box"><h3>Settings</h3><p>Mode, hotkey, CPU threads, minimum hold time, paste target on Wayland (terminal or applications).</p></div><div class="box"><h3>Wayland and X11</h3><p>On Wayland via evdev and ydotool, on X11 with pynput/xdotool. On Windows everything goes through pynput.</p></div><div class="box"><h3>German, on the CPU</h3><p>German fine-tuned Parakeet model via sherpa-onnx. Measured on a Ryzen 9 workstation with 4 threads: about 50 ms decode time for 2 seconds of audio.</p></div></div>
+</div>
+
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-num">03</span>
+      <h2 data-lang="de">Offline und Datenschutz</h2>
+      <h2 data-lang="en">Offline and privacy</h2>
+    </div>
+<div class="reveal" data-lang="de">
+<ul>
+<li><b>Kein API-Schlüssel, keine Cloud:</b> Die Erkennung läuft lokal auf der CPU. Im Betrieb öffnet Dictate keine Netzwerkverbindung.</li>
+<li><b>Nichts wird gespeichert:</b> Aufnahmen liegen nur im Arbeitsspeicher und werden nach der Transkription verworfen; der erkannte Text wird nirgends abgelegt.</li>
+<li><b>Keine Telemetrie.</b> Das Protokoll enthält nur Warnungen und Fehler, keinen Text und kein Audio.</li>
+<li><b>Einziger Netzwerkzugriff:</b> der optionale, einmalige Download des Sprachmodells (etwa 640 MB) von HuggingFace, den du in den Einstellungen selbst auslöst.</li>
+<li><b>Unter Wayland</b> liegt der Text für etwa 0,3 Sekunden in der Zwischenablage, danach wird der vorherige Inhalt wiederhergestellt; ein Zwischenablage-Verlauf auf dem System könnte ihn in diesem Moment mitschreiben.</li>
+</ul>
+<p>Für Firmen gibt es eine ausführliche Datenschutz-Dokumentation (Deutsch) für Datenschutzbeauftragte, IT und Betriebsrat: <a href="https://github.com/luport-ai/dictate-app/blob/main/docs/DATENSCHUTZ.md" target="_blank" rel="noopener">DATENSCHUTZ.md</a>. Sie ist eine technische Dokumentation und keine Rechtsberatung; die rechtliche Bewertung bleibt beim Verantwortlichen.</p>
+</div>
+<div class="reveal" data-lang="en">
+<ul>
+<li><b>No API key, no cloud:</b> recognition runs locally on the CPU. While in use, Dictate opens no network connection.</li>
+<li><b>Nothing is stored:</b> recordings live in memory only and are discarded after transcription; the recognised text is kept nowhere.</li>
+<li><b>No telemetry.</b> The log holds warnings and errors only, no text and no audio.</li>
+<li><b>The only network access:</b> the optional one-time download of the speech model (about 640 MB) from HuggingFace, which you trigger yourself in Settings.</li>
+<li><b>On Wayland</b> the text sits on the clipboard for about 0.3 seconds and the previous content is then restored; a clipboard manager on the system could record it at that moment.</li>
+</ul>
+<p>For companies there is detailed privacy documentation (German) for data protection officers, IT and works councils: <a href="https://github.com/luport-ai/dictate-app/blob/main/docs/DATENSCHUTZ.md" target="_blank" rel="noopener">DATENSCHUTZ.md</a>. It is technical documentation and not legal advice; the legal assessment remains with the controller.</p>
+</div>
+
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-num">04</span>
+      <h2 data-lang="de">Installation</h2>
+      <h2 data-lang="en">Installation</h2>
+    </div>
+<div class="reveal" data-lang="de">
+<p>Der Code ist öffentlich: <a href="https://github.com/luport-ai/dictate-app" target="_blank" rel="noopener">github.com/luport-ai/dictate-app</a>. Voraussetzungen: Python 3.10+, ein Mikrofon, etwa 640 MB Platz für das Sprachmodell.</p>
+<h3>Linux</h3>
+<pre><code>git clone https://github.com/luport-ai/dictate-app.git
+cd dictate
+./scripts/install.sh</code></pre>
+<p>Der Installer richtet Systempakete, die Python-Pakete, die Gruppe <code>input</code> (für evdev unter Wayland) und einen Menüeintrag ein. Danach einmal ab- und anmelden. Das Modell lädst du über die Einstellungen herunter.</p>
+<h3>Windows 10/11</h3>
+<p>Python 3.10+ von python.org installieren (Haken bei „Add python.exe to PATH“), dann in PowerShell:</p>
+<pre><code>git clone https://github.com/luport-ai/dictate-app.git
+cd dictate
+powershell -ExecutionPolicy Bypass -File scripts/install.ps1</code></pre>
+<p class="fine">Unter Windows lassen sich Maus-Seitentasten nicht als Hotkey verwenden; alle Tastaturtasten funktionieren.</p>
+</div>
+<div class="reveal" data-lang="en">
+<p>The code is public: <a href="https://github.com/luport-ai/dictate-app" target="_blank" rel="noopener">github.com/luport-ai/dictate-app</a>. Requirements: Python 3.10+, a microphone, about 640 MB of space for the speech model.</p>
+<h3>Linux</h3>
+<pre><code>git clone https://github.com/luport-ai/dictate-app.git
+cd dictate
+./scripts/install.sh</code></pre>
+<p>The installer sets up system packages, the Python packages, the <code>input</code> group (for evdev on Wayland) and a menu entry. Log out and back in once afterwards. You download the model from Settings.</p>
+<h3>Windows 10/11</h3>
+<p>Install Python 3.10+ from python.org (tick “Add python.exe to PATH”), then in PowerShell:</p>
+<pre><code>git clone https://github.com/luport-ai/dictate-app.git
+cd dictate
+powershell -ExecutionPolicy Bypass -File scripts/install.ps1</code></pre>
+<p class="fine">On Windows, mouse side buttons cannot be used as a hotkey; all keyboard keys work.</p>
+</div>
+
+  </div>
+</section>
+
+<section style="border-bottom:0">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-num">05</span>
+      <h2 data-lang="de">Lizenz und Namensnennung</h2>
+      <h2 data-lang="en">Licence and credits</h2>
+    </div>
+<img class="appicon reveal" src="media/icon.png" width="64" height="64" alt="Dictate-Symbol / Dictate icon"><div class="reveal" data-lang="de">
+<p>Basiert auf dictate von winidi (<a href="https://github.com/winidi/brepper-dictate" target="_blank" rel="noopener">github.com/winidi/brepper-dictate</a>), MIT-Lizenz. Diese Fassung ist ein Fork von einem Stand vor dem Wechsel des Originals zu AGPL-3.0 und ergänzt Tray-Oberfläche, Datenschutz-Härtung, Windows-Installer und Tests. Lizenztext: <a href="https://github.com/luport-ai/dictate-app/blob/main/LICENSE" target="_blank" rel="noopener">LICENSE</a> (MIT; Copyright 2026 winidi und Fabrizio La Verde / Luport).</p>
+<p>Sprachmodell (CC-BY-4.0): <a href="https://huggingface.co/flozen1981/parakeet-primeline-onnx" target="_blank" rel="noopener">primeline</a>, <a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3" target="_blank" rel="noopener">NVIDIA parakeet-tdt-0.6b-v3</a>; Laufzeit: <a href="https://github.com/k2-fsa/sherpa-onnx" target="_blank" rel="noopener">k2-fsa/sherpa-onnx</a> (Apache-2.0).</p>
+</div>
+<div class="reveal" data-lang="en">
+<p>Based on dictate by winidi (<a href="https://github.com/winidi/brepper-dictate" target="_blank" rel="noopener">github.com/winidi/brepper-dictate</a>), MIT licence. This version is a fork of a state before the original moved to AGPL-3.0 and adds the tray interface, privacy hardening, the Windows installer and tests. Licence text: <a href="https://github.com/luport-ai/dictate-app/blob/main/LICENSE" target="_blank" rel="noopener">LICENSE</a> (MIT; copyright 2026 winidi and Fabrizio La Verde / Luport).</p>
+<p>Speech model (CC-BY-4.0): <a href="https://huggingface.co/flozen1981/parakeet-primeline-onnx" target="_blank" rel="noopener">primeline</a>, <a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3" target="_blank" rel="noopener">NVIDIA parakeet-tdt-0.6b-v3</a>; runtime: <a href="https://github.com/k2-fsa/sherpa-onnx" target="_blank" rel="noopener">k2-fsa/sherpa-onnx</a> (Apache-2.0).</p>
+</div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-lang="de">Dictate — Offline-Diktieren · Linux und Windows · Open Source (MIT)</span>
+    <span data-lang="en">Dictate — offline dictation · Linux and Windows · open source (MIT)</span>
+    <p class="legal-links"><span data-lang="de"><a href="https://luport.de/impressum.html" target="_top">Impressum</a> · <a href="https://luport.de/datenschutz.html" target="_top">Datenschutz</a></span><span data-lang="en"><a href="https://luport.de/impressum.html" target="_top">Legal notice</a> · <a href="https://luport.de/datenschutz.html" target="_top">Privacy</a></span></p>
+  </div>
+</footer>
+
+<script>
+/* language follows the Luport host page (no switch of its own) */
+function setLang(l){document.documentElement.lang=l;}
+try{var _l=localStorage.getItem('luport-lang');if(_l==='de'||_l==='en')setLang(_l);}catch(e){}
+function localHost(h){return h==='localhost'||h==='127.0.0.1'||h==='[::1]';}
+function fromParent(e){return e.source===parent&&(e.origin===location.origin||(location.protocol==='file:'&&e.origin==='null'));}
+window.addEventListener('message',function(e){
+  if(!e.data||!fromParent(e))return;
+  if(e.data.type==='luport:lang'&&(e.data.lang==='de'||e.data.lang==='en'))setLang(e.data.lang);
+  if(e.data.type==='luport:measure')send();
+});
+/* report own height to the host page so the iframe can size itself (no inner scrollbar) */
+function send(){
+  if(window.self===window.top)return;
+  var h=Math.max(document.documentElement.scrollHeight,document.body?document.body.scrollHeight:0,
+                 document.documentElement.offsetHeight,document.body?document.body.offsetHeight:0);
+  try{parent.postMessage({type:'luport:height',h:h,height:h},(/^https?:$/.test(location.protocol)?location.origin:'*'));}catch(e){}
+}
+window.addEventListener('load',send);
+window.addEventListener('resize',send);
+if('ResizeObserver' in window){try{new ResizeObserver(send).observe(document.documentElement);}catch(e){}}
+send();
+/* reveal on scroll */
+(function(){
+  var els=[].slice.call(document.querySelectorAll('.reveal'));
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.08});
+  els.forEach(function(e){io.observe(e);});
+})();
+</script>
+</body>
+</html>
