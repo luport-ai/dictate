@@ -3,6 +3,7 @@
 .box{border:1px solid var(--line-strong);background:var(--panel);border-radius:10px;padding:18px 20px}
 .box h3{margin:0 0 8px;font-size:16px}
 .box p{margin:0;color:var(--ink-dim);font-size:14px;line-height:1.6}
+.box.wide{grid-column:1/-1;border-color:var(--neon-line,var(--line-strong))}
 .steps{counter-reset:s;list-style:none;padding:0;margin:20px 0}
 .steps li{counter-increment:s;position:relative;padding:0 0 0 58px;margin:0 0 20px}
 .steps li::before{content:counter(s,decimal-leading-zero);left:0;top:-2px;font-weight:800;font-size:22px;color:var(--neon);opacity:.8}
