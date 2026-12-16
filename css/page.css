@@ -34,8 +34,13 @@ figcaption{font-size:12px;line-height:1.5;color:var(--ink-faint);margin-top:8px}
 .mock .acts span{border:1px solid var(--line-strong);border-radius:4px;padding:5px 14px;color:var(--ink-dim)}
 
 /* download buttons (Linux, Windows, repo): quiet like the GitHub button, accent on the OS icon */
-.dl-row{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 22px}
-.dl-btn{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border-radius:10px;border:1px solid var(--line-strong);background:var(--panel);color:var(--ink);font-size:13px;font-weight:700;letter-spacing:.02em;text-decoration:none;transition:border-color .25s,box-shadow .25s,transform .25s}
-.dl-btn svg{width:16px;height:16px;fill:currentColor;flex:none}
-.dl-btn.os svg{fill:var(--neon)}
-.dl-btn:hover{border-color:var(--neon);transform:translateY(-1px);box-shadow:0 0 22px -8px var(--neon)}
+.dl-row{display:flex;flex-wrap:wrap;gap:12px;margin:4px 0 22px}
+.dl-row.top{margin:28px 0 0}
+.dl-btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 20px;border-radius:10px;border:1px solid var(--line-strong);background:var(--panel);color:var(--ink);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;font-weight:700;letter-spacing:.01em;text-decoration:none;transition:border-color .25s,box-shadow .25s,transform .25s}
+.dl-btn svg{width:18px;height:18px;fill:currentColor;flex:none}
+.dl-btn:hover{border-color:var(--neon);color:var(--neon);transform:translateY(-2px)}
+/* main downloads: filled in the page accent with a soft glow */
+.dl-btn.os{background:var(--neon);border-color:var(--neon);color:#16040f;box-shadow:0 0 30px -8px var(--neon)}
+.dl-btn.os svg{fill:currentColor}
+.dl-btn.os:hover{color:#16040f;box-shadow:0 0 44px -6px var(--neon)}
+.dl-btn:focus-visible{outline:2px solid var(--neon-2);outline-offset:3px}
