@@ -17,6 +17,11 @@ test('Inhalt: Ablauf, offline, Plattformen, Installation mit öffentlichem Repo'
   assert.ok(h.includes('scripts/install.ps1'));
   assert.ok(h.includes('https://github.com/luport-ai/dictate-app'));
   assert.ok(h.includes('docs/DATENSCHUTZ.md'));
+  // download buttons: repo, Linux and Windows release assets (both languages)
+  for (const f of ['dictate-linux.tar.gz', 'dictate-windows.zip']) {
+    assert.equal(h.split(`https://github.com/luport-ai/dictate-app/releases/latest/download/${f}`).length - 1 >= 4, true, f);
+  }
+  assert.ok(h.includes('install.cmd'));
 });
 
 test('Pflichtangaben: winidi/MIT, LICENSE-Link, Modell-Namensnennung, kein "Brepper" als Name', () => {

@@ -36,6 +36,8 @@ if(/^https?:$/.test(location.protocol))location.replace(location.origin+'/#dicta
     <p class="hero-sub reveal" data-lang="de"><b>Dictate</b> schreibt, was du sagst, dorthin, wo dein Cursor steht – offline auf der CPU, ohne API-Schlüssel, ohne Cloud. Nichts wird gespeichert, keine Telemetrie.</p>
     <p class="hero-sub reveal" data-lang="en"><b>Dictate</b> types what you say wherever your cursor is – offline on the CPU, no API key, no cloud. Nothing is stored, no telemetry.</p>
     <div class="meta-row reveal"><span class="tag">// offline</span><span class="tag">// Linux X11 / Wayland</span><span class="tag">// Windows 10/11</span><span class="tag">// Open Source (MIT)</span></div>
+    <div class="dl-row reveal" data-lang="de"><a class="dl-btn" href="https://github.com/luport-ai/dictate-app" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.81.06 1.23.83 1.23.83.72 1.23 1.88.87 2.34.67.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg><span>Zum GitHub-Repo</span></a><a class="dl-btn primary" href="https://github.com/luport-ai/dictate-app/releases/latest/download/dictate-linux.tar.gz" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 1h2v7.6l2.6-2.6 1.4 1.4L8 12.4 3 7.4 4.4 6 7 8.6V1Zm-5 12h12v2H2v-2Z"/></svg><span>Linux-Installer herunterladen</span></a><a class="dl-btn primary" href="https://github.com/luport-ai/dictate-app/releases/latest/download/dictate-windows.zip" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 1h2v7.6l2.6-2.6 1.4 1.4L8 12.4 3 7.4 4.4 6 7 8.6V1Zm-5 12h12v2H2v-2Z"/></svg><span>Windows-Installer herunterladen</span></a></div>
+    <div class="dl-row reveal" data-lang="en"><a class="dl-btn" href="https://github.com/luport-ai/dictate-app" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.81.06 1.23.83 1.23.83.72 1.23 1.88.87 2.34.67.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg><span>GitHub repository</span></a><a class="dl-btn primary" href="https://github.com/luport-ai/dictate-app/releases/latest/download/dictate-linux.tar.gz" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 1h2v7.6l2.6-2.6 1.4 1.4L8 12.4 3 7.4 4.4 6 7 8.6V1Zm-5 12h12v2H2v-2Z"/></svg><span>Download Linux installer</span></a><a class="dl-btn primary" href="https://github.com/luport-ai/dictate-app/releases/latest/download/dictate-windows.zip" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 1h2v7.6l2.6-2.6 1.4 1.4L8 12.4 3 7.4 4.4 6 7 8.6V1Zm-5 12h12v2H2v-2Z"/></svg><span>Download Windows installer</span></a></div>
   </div>
 </header>
 
@@ -128,29 +130,27 @@ if(/^https?:$/.test(location.protocol))location.replace(location.origin+'/#dicta
 <div class="reveal" data-lang="de">
 <p>Der Code ist öffentlich: <a href="https://github.com/luport-ai/dictate-app" target="_blank" rel="noopener">github.com/luport-ai/dictate-app</a>. Voraussetzungen: Python 3.10+, ein Mikrofon, etwa 640 MB Platz für das Sprachmodell.</p>
 <h3>Linux</h3>
-<pre><code>git clone https://github.com/luport-ai/dictate-app.git
-cd dictate
+<p><a href="https://github.com/luport-ai/dictate-app/releases/latest/download/dictate-linux.tar.gz" target="_blank" rel="noopener">dictate-linux.tar.gz</a> herunterladen, in einen Ordner entpacken, der bleiben soll (Dictate läuft von dort), und darin den Installer starten:</p>
+<pre><code>tar xzf dictate-linux.tar.gz
+cd dictate-*/
 ./scripts/install.sh</code></pre>
 <p>Der Installer richtet Systempakete, die Python-Pakete, die Gruppe <code>input</code> (für evdev unter Wayland) und einen Menüeintrag ein. Danach einmal ab- und anmelden. Das Modell lädst du über die Einstellungen herunter.</p>
 <h3>Windows 10/11</h3>
-<p>Python 3.10+ von python.org installieren (Haken bei „Add python.exe to PATH“), dann in PowerShell:</p>
-<pre><code>git clone https://github.com/luport-ai/dictate-app.git
-cd dictate
-powershell -ExecutionPolicy Bypass -File scripts/install.ps1</code></pre>
+<p>Python 3.10+ von python.org installieren (Haken bei „Add python.exe to PATH“). Dann <a href="https://github.com/luport-ai/dictate-app/releases/latest/download/dictate-windows.zip" target="_blank" rel="noopener">dictate-windows.zip</a> herunterladen, in einen Ordner entpacken, der bleiben soll, und <code>install.cmd</code> doppelt anklicken. Dictate erscheint danach im Startmenü.</p>
+<p class="fine">Prüfsummen (<code>SHA256SUMS</code>) und ältere Versionen stehen auf der <a href="https://github.com/luport-ai/dictate-app/releases" target="_blank" rel="noopener">Release-Seite</a>. Alternativ direkt aus dem Quellcode: <code>git clone https://github.com/luport-ai/dictate-app.git</code>, dann <code>./scripts/install.sh</code> bzw. <code>powershell -ExecutionPolicy Bypass -File scripts/install.ps1</code>.</p>
 <p class="fine">Unter Windows lassen sich Maus-Seitentasten nicht als Hotkey verwenden; alle Tastaturtasten funktionieren.</p>
 </div>
 <div class="reveal" data-lang="en">
 <p>The code is public: <a href="https://github.com/luport-ai/dictate-app" target="_blank" rel="noopener">github.com/luport-ai/dictate-app</a>. Requirements: Python 3.10+, a microphone, about 640 MB of space for the speech model.</p>
 <h3>Linux</h3>
-<pre><code>git clone https://github.com/luport-ai/dictate-app.git
-cd dictate
+<p>Download <a href="https://github.com/luport-ai/dictate-app/releases/latest/download/dictate-linux.tar.gz" target="_blank" rel="noopener">dictate-linux.tar.gz</a>, extract it to a folder you keep (Dictate runs from there) and start the installer inside it:</p>
+<pre><code>tar xzf dictate-linux.tar.gz
+cd dictate-*/
 ./scripts/install.sh</code></pre>
 <p>The installer sets up system packages, the Python packages, the <code>input</code> group (for evdev on Wayland) and a menu entry. Log out and back in once afterwards. You download the model from Settings.</p>
 <h3>Windows 10/11</h3>
-<p>Install Python 3.10+ from python.org (tick “Add python.exe to PATH”), then in PowerShell:</p>
-<pre><code>git clone https://github.com/luport-ai/dictate-app.git
-cd dictate
-powershell -ExecutionPolicy Bypass -File scripts/install.ps1</code></pre>
+<p>Install Python 3.10+ from python.org (tick “Add python.exe to PATH”). Then download <a href="https://github.com/luport-ai/dictate-app/releases/latest/download/dictate-windows.zip" target="_blank" rel="noopener">dictate-windows.zip</a>, extract it to a folder you keep and double-click <code>install.cmd</code>. Dictate then appears in the Start menu.</p>
+<p class="fine">Checksums (<code>SHA256SUMS</code>) and older versions are on the <a href="https://github.com/luport-ai/dictate-app/releases" target="_blank" rel="noopener">releases page</a>. Or straight from source: <code>git clone https://github.com/luport-ai/dictate-app.git</code>, then <code>./scripts/install.sh</code> or <code>powershell -ExecutionPolicy Bypass -File scripts/install.ps1</code>.</p>
 <p class="fine">On Windows, mouse side buttons cannot be used as a hotkey; all keyboard keys work.</p>
 </div>
 

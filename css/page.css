@@ -32,3 +32,11 @@ figcaption{font-size:12px;line-height:1.5;color:var(--ink-faint);margin-top:8px}
 .mock .stat{padding:4px 14px 12px;color:var(--ink-dim)}
 .mock .acts{display:flex;gap:10px;padding:0 14px 14px}
 .mock .acts span{border:1px solid var(--line-strong);border-radius:4px;padding:5px 14px;color:var(--ink-dim)}
+
+/* download buttons (repo, Linux, Windows) */
+.dl-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.dl-btn{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border-radius:10px;border:1px solid var(--line-strong);background:var(--panel);color:var(--ink);font-size:13px;font-weight:700;letter-spacing:.02em;text-decoration:none;transition:border-color .25s,box-shadow .25s,transform .25s}
+.dl-btn svg{width:16px;height:16px;fill:currentColor;flex:none}
+.dl-btn:hover{border-color:var(--neon);transform:translateY(-1px)}
+.dl-btn.primary{background:var(--neon);border-color:var(--neon);color:#16030f}
+.dl-btn.primary:hover{box-shadow:0 0 24px -6px var(--neon)}
