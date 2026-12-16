@@ -50,3 +50,10 @@ test('Bilder: nur icon.png (256 px), klein; die Illustration ist Inline-SVG', ()
   assert.deepEqual(files.sort(), ['media/icon.png']);
   assert.ok(size('media/icon.png') < 100 * 1024);
 });
+
+test('Kopf: Schlagwörter (meta-row) stehen über den Buttons', () => {
+  const h = read('index.html');
+  const head = h.slice(h.indexOf('<header'), h.indexOf('</header>'));
+  assert.ok(head.includes('class="meta-row') && head.includes('class="dl-row'));
+  assert.ok(head.indexOf('class="meta-row') < head.indexOf('class="dl-row'));
+});
