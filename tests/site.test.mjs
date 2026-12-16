@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { commonChecks, read, size, walk } from './common.mjs';
+import { relative, sep } from 'node:path';
+import { commonChecks, read, root, size, walk } from './common.mjs';
 
 commonChecks({ redirect: "location.replace(location.origin+'/#dictate')", parentTarget: 'location.origin' });
 
@@ -44,8 +45,8 @@ test('Ehrlichkeit: keine Zusage "DSGVO-konform/zertifiziert", Illustration geken
   assert.match(h, /keine Rechtsberatung/);
 });
 
-test('Bilder: nur icon.png (256 px) und Illustration, klein', () => {
-  const files = walk().filter((f) => /\.(png|jpe?g|webp|gif|mp4|svg)$/i.test(f)).map((f) => f.replace(/.*\/dictate-web\//, ''));
+test('Bilder: nur icon.png (256 px), klein; die Illustration ist Inline-SVG', () => {
+  const files = walk().filter((f) => /\.(png|jpe?g|webp|gif|mp4|svg)$/i.test(f)).map((f) => relative(root, f).split(sep).join('/')); // unabhängig vom Ordnernamen
   assert.deepEqual(files.sort(), ['media/icon.png']);
   assert.ok(size('media/icon.png') < 100 * 1024);
 });
