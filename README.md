@@ -10,7 +10,7 @@ Project page for Dictate (offline dictation for Linux and Windows), static, no e
 
 Adresse / URL: https://ai.luport.de/dictate/
 
-Impressum und Datenschutz: https://luport.de/impressum.html, https://luport.de/datenschutz.html
+Impressum und Datenschutz: https://luport.de/impressum.html, https://luport.de/privacy.html
 
 © Luport. Alle Rechte vorbehalten. Der Code und die Inhalte dieses Repos sind öffentlich einsehbar, aber nicht frei lizenziert.
 © Luport. All rights reserved. The code and content of this repo are publicly viewable but not freely licensed.
